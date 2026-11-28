@@ -110,6 +110,18 @@ checks["new position-sizing scene keys have Blender geometry, camera motion and 
 )
 latest_short_path = sorted((root / "posts").glob("*.short.json"))[-1]
 latest_short = json.loads(latest_short_path.read_text(encoding="utf-8"))
+review = latest_short.get("automated_review", {})
+required_release_attestations = (
+    "public_safety_reviewed",
+    "claims_checked_against_sources",
+    "rights_and_asset_origin_reviewed",
+    "disclosure_verified",
+)
+checks["latest daily storyboard contains exact release-validator review attestations"] = (
+    all(review.get(key) is True for key in required_release_attestations)
+    and bool(review.get("approved_source_domains"))
+    and all(review.get(key) is True for key in ("privacy_reviewed", "rights_reviewed", "disclosure_reviewed"))
+)
 latest_visuals = {scene.get("visual") for scene in latest_short.get("scenes", [])}
 supported_visuals = {"idea", "timestamp", "gaps", "source", "stand_down", "brand",
                      "risk_budget", "stop_distance", "unit_value", "position_size", "minimum_unit"}
