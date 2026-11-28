@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:05,023
+Before a setup can be reviewed, check when the underlying evidence was created.
+
+2
+00:00:05,023 --> 00:00:06,845
+Use completed, timestamped bars.
+
+3
+00:00:06,845 --> 00:00:11,399
+An unfinished candle can change before the session is over.
+
+4
+00:00:11,399 --> 00:00:14,506
+Confirm the data source and the market scope.
+
+5
+00:00:14,506 --> 00:00:16,836
+Different routes can show different evidence.
+
+6
+00:00:16,836 --> 00:00:22,294
+Look for stale quotes, missing history or material gaps before interpreting a setup.
+
+7
+00:00:22,294 --> 00:00:28,031
+Only after freshness, liquidity and intraday confirmation are checked should a setup be
+
+8
+00:00:28,031 --> 00:00:30,238
+considered eligible for further review.
+
+9
+00:00:30,238 --> 00:00:36,053
+If the evidence chain cannot be verified, standing down is the disciplined result.
